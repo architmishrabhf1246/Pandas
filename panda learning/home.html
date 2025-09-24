@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panda Learning</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+        :root {
+            --primary-green: #4CAF50;
+            --light-green-bg: #e8f5e9;
+            --dark-text: #333333;
+            --medium-text: #555555;
+            --box-bg: #ffffff;
+            --box-shadow: rgba(0, 0, 0, 0.1);
+            --header-shadow: rgba(0, 0, 0, 0.15);
+            --icon-bg-hover: #dcf1e0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-image: url('Gemini_Generated_Image_mjrgmwmjrgmwmjrg.png'); 
+            background-size: 150px; 
+            background-repeat: repeat;
+            color: var(--dark-text);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .header-section {
+            background-color: var(--primary-green);
+            color: white;
+            padding: 20px 30px;
+            text-align: center;
+            font-size: 2.2em;
+            font-weight: 700;
+            box-shadow: 0 4px 10px var(--header-shadow);
+            margin-bottom: 20px;
+        }
+
+        .main-content-wrapper {
+            max-width: 1000px;
+            margin: 30px auto;
+            background-color: var(--box-bg);
+            border-radius: 20px;
+            box-shadow: 0 10px 25px var(--box-shadow);
+            padding: 30px;
+            flex-grow: 1;
+        }
+
+        .hero-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            background-color: var(--light-green-bg);
+            padding: 40px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            text-align: left;
+        }
+
+        .hero-image {
+            width: 180px;
+            height: auto;
+            flex-shrink: 0;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .hero-content h1 {
+            color: var(--primary-green);
+            font-size: 2.8em;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .hero-content p {
+            color: var(--medium-text);
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        .subject-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            padding: 20px 0;
+            justify-items: center;
+            position: relative;
+        }
+
+        .subject-icon {
+            background-color: var(--box-bg);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            width: 180px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .subject-icon:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+            background-color: var(--icon-bg-hover);
+        }
+
+        .subject-icon img {
+            width: 95px;
+            height: 95px;
+            margin-bottom: 15px;
+        }
+
+        .subject-icon p {
+            font-weight: 600;
+            color: var(--dark-text);
+            font-size: 1.1em;
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            .hero-section {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+            }
+            .hero-content h1 {
+                font-size: 2em;
+            }
+            .hero-content p {
+                font-size: 1em;
+            }
+            .subject-grid {
+                grid-template-columns: 1fr;
+            }
+            .header-section {
+                font-size: 1.8em;
+                padding: 15px 20px;
+            }
+            .main-content-wrapper {
+                margin: 20px;
+                padding: 20px;
+            }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body style="background-color: lightgreen;">
+   <header class="header-section">
+       Panda Learning
+   </header>
+   <div class="main-content-wrapper">
+        <div class="hero-section">
+            <img src="image.png" alt="Studious Panda" class="hero-image">
+            <div class="hero-content">
+                <h1>Welcome to Your Learning Adventure!</h1>
+                <p>Explore a world of knowledge with interactive lessons, engaging videos, and practice questions tailored just for you.</p>
+            </div>
+        </div>
+
+        <div class="subject-grid">
+            <div class="subject-icon">
+                <img src="image1.png" alt="Mathematics Icon">
+                <a href="maths.html" style="color:black">Mathematics</a>
+            </div>
+            <div class="subject-icon" >
+                <img src="image3.png" alt="Science Icon">
+                <a href="maths.html" style="color:black">Science</a>
+            </div>
+            <div class="subject-icon">
+                <img src="image2.png" alt="History Icon">
+                <a href="maths.html" style="color:black">History</a>
+            </div>
+            <div class="subject-icon">
+                <img src="image4.png" alt="English Icon">
+                <a href="maths.html" style="color:black">English</a>
+            </div>
+
+        </div>
+    </div>
+    
+    <section class="py-5 bg-white text-center">
+      <div class="container">
+        <h2 class="mb-5">Why Choose Panda Learning?</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <img src="https://img.icons8.com/color/96/teacher.png" alt="Expert Tutors">
+            <h5 class="mt-3">Expert Tutors</h5>
+            <p>Learn from India’s top educators with years of experience in mentoring students.</p>
+          </div>
+          <div class="col-md-4">
+            <img src="https://img.icons8.com/color/96/youtube-play.png" alt="Video Lessons">
+            <h5 class="mt-3">Video Lessons</h5>
+            <p>Engaging animations and real-world examples to make learning fun.</p>
+          </div>
+          <div class="col-md-4">
+            <img src="https://img.icons8.com/color/96/goal.png" alt="Progress Tracking">
+            <h5 class="mt-3">Progress Tracker</h5>
+            <p>Track your learning goals, strengths, and improvement areas in real time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5 bg-light">
+      <div class="container text-center">
+        <h2 class="mb-5">What Students Say</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <blockquote class="blockquote">
+              <p>“Panda Learning helped me ace my board exams with confidence!”</p>
+              <footer class="blockquote-footer">Anika Sharma, Class 10</footer>
+            </blockquote>
+          </div>
+          <div class="col-md-4">
+            <blockquote class="blockquote">
+              <p>“I love the coding lessons! They make learning fun and practical.”</p>
+              <footer class="blockquote-footer">Rohit Mehta, Class 11</footer>
+            </blockquote>
+          </div>
+          <div class="col-md-4">
+            <blockquote class="blockquote">
+              <p>“The learning experience is top-notch.”</p>
+              <footer class="blockquote-footer">Sanya Iyer, Class 12</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-4 bg-dark text-white text-center">
+      <div class="container">
+        <p class="mb-1">&copy; 2025 Hackbattle Panda. All rights reserved.</p>
+        <small>Designed by Shashwat Singh, Devanupriya Jain, Archit Mishra, Arnav Dubey & Sarthak Narang.</small>
+      </div>
+    </footer>
+    
+</body>
+</html>
